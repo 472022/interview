@@ -1,0 +1,95 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ ProMock" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: ProMock
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Jobs" [ref=e11] [cursor=pointer]:
+            - /url: /jobs
+          - link "Resume" [ref=e12] [cursor=pointer]:
+            - /url: /resume
+          - link "Settings" [ref=e13] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e14]:
+          - generic "QA Tester" [ref=e15]: Q
+          - button "Sign out" [ref=e16]
+    - main [ref=e17]:
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - link "Back to dashboard" [ref=e149] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e150]
+            - text: Back to dashboard
+          - generic [ref=e152]:
+            - img [ref=e154]
+            - generic [ref=e157]:
+              - heading "Start a new interview" [level=1] [ref=e158]
+              - paragraph [ref=e159]: Pick a language and tell the AI what role you're practising for.
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - img [ref=e162]
+            - heading "Pick a template" [level=2] [ref=e165]
+          - generic [ref=e166]:
+            - button "Python Developer Selected Backend, async, profiling" [ref=e233]:
+              - generic [ref=e168]:
+                - img [ref=e170]
+                - generic [ref=e174]:
+                  - generic [ref=e175]:
+                    - heading "Python Developer" [level=3] [ref=e176]
+                    - generic [ref=e234]: Selected
+                  - paragraph [ref=e177]: Backend, async, profiling
+            - button "Frontend Developer React, accessibility, performance" [ref=e178]:
+              - generic [ref=e179]:
+                - img [ref=e181]
+                - generic [ref=e185]:
+                  - heading "Frontend Developer" [level=3] [ref=e187]
+                  - paragraph [ref=e188]: React, accessibility, performance
+        - generic [ref=e189]:
+          - generic [ref=e190]:
+            - generic [ref=e191]:
+              - img [ref=e192]
+              - generic [ref=e195]: Interview language
+            - generic [ref=e196]:
+              - button "English English" [ref=e197]:
+                - generic [ref=e198]: English
+                - generic [ref=e199]: English
+              - button "Hindi हिन्दी" [ref=e200]:
+                - generic [ref=e201]: Hindi
+                - generic [ref=e202]: हिन्दी
+              - button "Marathi मराठी" [ref=e203]:
+                - generic [ref=e204]: Marathi
+                - generic [ref=e205]: मराठी
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - img [ref=e208]
+              - generic [ref=e211]: Target role(optional)
+            - textbox "Target role(optional)" [ref=e212]:
+              - /placeholder: e.g. Senior Frontend Engineer
+              - text: Python Developer
+          - generic [ref=e213]:
+            - generic [ref=e214]:
+              - generic [ref=e215]:
+                - img [ref=e216]
+                - generic [ref=e219]: Job description
+              - button "Upload .txt / .md" [ref=e220]:
+                - img [ref=e221]
+                - text: Upload .txt / .md
+            - textbox "Job description" [ref=e225]:
+              - /placeholder: Paste the job description here, or drag & drop a .txt / .md file…
+              - text: "We're hiring a Python Developer to design and build backend services for a high-traffic platform. Responsibilities: - Build and maintain RESTful APIs using FastAPI / Django - Design schemas and queries with SQLAlchemy + PostgreSQL - Profile and optimise CPU and I/O bound code - Write thorough unit, integration, and property-based tests - Collaborate with frontend and infra teams on contract-driven design Requirements: - 3+ years Python experience in production - Strong understanding of async (asyncio), the GIL, and concurrency primitives - Experience with type hints, Pydantic, and modern Python tooling (uv, ruff, mypy) - Comfortable with Docker, CI/CD pipelines, and observability tools"
+            - generic [ref=e227]: ✓ 696 characters
+          - generic [ref=e228]:
+            - paragraph [ref=e229]: You can end the session at any time. The AI will tailor questions to the JD.
+            - button "Start interview" [ref=e230]:
+              - text: Start interview
+              - img [ref=e235]
+  - button "Open Next.js Dev Tools" [ref=e142] [cursor=pointer]:
+    - img [ref=e143]
+  - alert [ref=e146]

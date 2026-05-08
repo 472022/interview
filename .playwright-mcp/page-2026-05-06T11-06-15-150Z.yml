@@ -1,0 +1,87 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "◆ ProMock" [ref=e5] [cursor=pointer]:
+        - /url: /dashboard
+        - generic [ref=e6]: ◆
+        - generic [ref=e7]: ProMock
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /dashboard
+        - link "New Interview" [ref=e10] [cursor=pointer]:
+          - /url: /interviews/new
+        - link "Jobs" [ref=e11] [cursor=pointer]:
+          - /url: /jobs
+        - link "Resume" [ref=e12] [cursor=pointer]:
+          - /url: /resume
+        - link "Settings" [ref=e13] [cursor=pointer]:
+          - /url: /settings
+      - generic [ref=e14]:
+        - generic "QA Tester" [ref=e15]: Q
+        - button "Sign out" [ref=e16]
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - link "Back to dashboard" [ref=e20] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e21]
+          - text: Back to dashboard
+        - generic [ref=e23]:
+          - img [ref=e25]
+          - generic [ref=e28]:
+            - heading "Start a new interview" [level=1] [ref=e29]
+            - paragraph [ref=e30]: Pick a language and tell the AI what role you're practising for.
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - img [ref=e33]
+          - heading "Pick a template" [level=2] [ref=e36]
+        - generic [ref=e37]:
+          - button "Python Developer Backend, async, profiling" [ref=e38]:
+            - generic [ref=e39]:
+              - img [ref=e41]
+              - generic [ref=e45]:
+                - heading "Python Developer" [level=3] [ref=e47]
+                - paragraph [ref=e48]: Backend, async, profiling
+          - button "Frontend Developer React, accessibility, performance" [ref=e49]:
+            - generic [ref=e50]:
+              - img [ref=e52]
+              - generic [ref=e56]:
+                - heading "Frontend Developer" [level=3] [ref=e58]
+                - paragraph [ref=e59]: React, accessibility, performance
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - img [ref=e63]
+            - generic [ref=e66]: Interview language
+          - generic [ref=e67]:
+            - button "English English" [ref=e68]:
+              - generic [ref=e69]: English
+              - generic [ref=e70]: English
+            - button "Hindi हिन्दी" [ref=e71]:
+              - generic [ref=e72]: Hindi
+              - generic [ref=e73]: हिन्दी
+            - button "Marathi मराठी" [ref=e74]:
+              - generic [ref=e75]: Marathi
+              - generic [ref=e76]: मराठी
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - img [ref=e79]
+            - generic [ref=e82]: Target role(optional)
+          - textbox "Target role(optional)" [ref=e83]:
+            - /placeholder: e.g. Senior Frontend Engineer
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - img [ref=e87]
+              - generic [ref=e90]: Job description
+            - button "Upload .txt / .md" [ref=e91]:
+              - img [ref=e92]
+              - text: Upload .txt / .md
+          - textbox "Job description" [ref=e96]:
+            - /placeholder: Paste the job description here, or drag & drop a .txt / .md file…
+          - generic [ref=e98]: 0 characters · 50+ recommended
+        - generic [ref=e99]:
+          - paragraph [ref=e100]: You can end the session at any time. The AI will tailor questions to the JD.
+          - button "Start interview" [disabled] [ref=e101]:
+            - text: Start interview
+            - img [ref=e102]

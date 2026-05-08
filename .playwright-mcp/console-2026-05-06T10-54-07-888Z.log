@@ -1,0 +1,33 @@
+[     197ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[     367ms] [LOG] [Fast Refresh] done in 278ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[     638ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[   14690ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   14895ms] [LOG] [Fast Refresh] done in 306ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   16037ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   16046ms] [LOG] [Fast Refresh] done in 113ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   16148ms] [WARNING] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:968
+[   51529ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   51534ms] [LOG] [Fast Refresh] done in 115ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   51996ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   51999ms] [LOG] [Fast Refresh] done in 106ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   53505ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   53573ms] [LOG] [Fast Refresh] done in 171ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   54239ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[   84354ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   85102ms] [LOG] [Fast Refresh] done in 853ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   85207ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   85409ms] [LOG] [Fast Refresh] done in 306ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   85565ms] [WARNING] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:968
+[   85575ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   85582ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  221602ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  221894ms] [LOG] [Fast Refresh] done in 399ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  222355ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  262892ms] [LOG] [Fast Refresh] done in 40638ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  263000ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  263443ms] [LOG] [Fast Refresh] done in 549ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  266077ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  267528ms] [INFO] publishing track {room: undefined, roomID: undefined, participant: undefined, pID: undefined, trackID: undefined} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:24273
+[  268684ms] [LOG] [Fast Refresh] done in 2710ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  269211ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  269957ms] [LOG] [Fast Refresh] done in 851ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809

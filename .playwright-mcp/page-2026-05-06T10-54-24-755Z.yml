@@ -1,0 +1,40 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e57] [cursor=pointer]:
+    - img [ref=e58]
+  - alert [ref=e61]
+  - main [ref=e62]:
+    - generic [ref=e63]:
+      - link "◆ ProMock" [ref=e64] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e65]: ◆
+        - generic [ref=e66]: ProMock
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - heading "Sign in" [level=1] [ref=e69]
+          - paragraph [ref=e70]: Welcome back — your sessions are waiting.
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - text: Email
+            - generic [ref=e73]:
+              - img
+              - textbox "Email" [ref=e74]:
+                - /placeholder: you@example.com
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: Password
+              - link "Forgot?" [ref=e78] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=e79]:
+              - img
+              - textbox "Password" [ref=e80]:
+                - /placeholder: ••••••••
+              - button "Show password" [ref=e81]:
+                - img [ref=e82]
+          - button "Sign in" [ref=e85]:
+            - text: Sign in
+            - img [ref=e86]
+        - generic [ref=e92]: or
+        - paragraph [ref=e93]:
+          - text: New to ProMock?
+          - link "Create an account →" [ref=e94] [cursor=pointer]:
+            - /url: /register

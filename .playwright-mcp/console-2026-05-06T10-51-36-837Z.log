@@ -1,0 +1,7 @@
+[     278ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[     340ms] [LOG] [Fast Refresh] done in 163ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[     604ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[   96324ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   97056ms] [LOG] [Fast Refresh] done in 838ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   99971ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:3000/api/auth/callback/credentials:0
+[  119649ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:3000/api/auth/callback/credentials:0

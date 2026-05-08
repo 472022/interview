@@ -1,0 +1,3 @@
+[    3315ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[    4032ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[    4156ms] [LOG] [Fast Refresh] done in 232ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809

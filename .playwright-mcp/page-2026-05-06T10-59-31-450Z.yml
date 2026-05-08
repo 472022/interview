@@ -1,0 +1,59 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ ProMock" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: ProMock
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Jobs" [ref=e11] [cursor=pointer]:
+            - /url: /jobs
+          - link "Resume" [ref=e12] [cursor=pointer]:
+            - /url: /resume
+          - link "Settings" [ref=e13] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e14]:
+          - generic "QA Tester" [ref=e15]: Q
+          - button "Sign out" [ref=e16]
+    - main [ref=e17]:
+      - generic:
+        - generic [ref=e237]:
+          - log [ref=e240]
+          - generic [ref=e254]:
+            - paragraph: Agent is listening, ask it a question
+            - generic "Voice assistant controls" [ref=e256]:
+              - generic [ref=e258]:
+                - textbox "Type something..." [ref=e259]
+                - button "Send" [disabled]:
+                  - img
+              - generic [ref=e260]:
+                - generic [ref=e261]:
+                  - generic [ref=e262]:
+                    - button "Toggle microphone" [pressed] [ref=e263]:
+                      - img
+                    - combobox [ref=e264]:
+                      - img
+                  - generic [ref=e265]:
+                    - button "Toggle camera" [ref=e266]:
+                      - img
+                    - combobox [ref=e267]:
+                      - img
+                  - button "Toggle screen share" [ref=e268]:
+                    - img
+                  - button "Toggle transcript" [pressed] [ref=e269]:
+                    - img
+                - button "END CALL" [ref=e274]:
+                  - img
+                  - generic [ref=e275]: END CALL
+        - paragraph [ref=e278]: Connecting to AI interviewer…
+        - generic:
+          - generic: REC
+        - button "Record screen" [ref=e280]: Record screen
+  - button "Open Next.js Dev Tools" [ref=e142] [cursor=pointer]:
+    - img [ref=e143]
+  - alert [ref=e146]

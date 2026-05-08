@@ -1,0 +1,43 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - link "◆ ProMock" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: ◆
+        - generic [ref=e6]: ProMock
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - heading "Sign in" [level=1] [ref=e9]
+          - paragraph [ref=e10]: Welcome back — your sessions are waiting.
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - text: Email
+            - generic [ref=e13]:
+              - img
+              - textbox "Email" [ref=e14]:
+                - /placeholder: you@example.com
+                - text: wrong@test.com
+          - generic [ref=e15]:
+            - generic [ref=e16]:
+              - generic [ref=e17]: Password
+              - link "Forgot?" [ref=e18] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=e19]:
+              - img
+              - textbox "Password" [ref=e20]:
+                - /placeholder: ••••••••
+                - text: wrongpassword
+              - button "Show password" [ref=e21]:
+                - img [ref=e22]
+          - generic [ref=e47]: Invalid email or password.
+          - button "Sign in" [ref=e25]:
+            - text: Sign in
+            - img [ref=e48]
+        - generic [ref=e32]: or
+        - paragraph [ref=e33]:
+          - text: New to ProMock?
+          - link "Create an account →" [ref=e34] [cursor=pointer]:
+            - /url: /register
+  - button "Open Next.js Dev Tools" [ref=e40] [cursor=pointer]:
+    - img [ref=e41]
+  - alert [ref=e44]

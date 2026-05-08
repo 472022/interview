@@ -1,0 +1,62 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ InterviewAI" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: InterviewAI
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Settings" [ref=e11] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e12]:
+          - generic "Test User" [ref=e13]: T
+          - button "Sign out" [ref=e14]
+    - main [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - heading "Dashboard" [level=1] [ref=e19]
+            - paragraph [ref=e20]: Track your progress and review past sessions.
+          - link "New Interview" [ref=e21] [cursor=pointer]:
+            - /url: /interviews/new
+            - img [ref=e22]
+            - text: New Interview
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - paragraph [ref=e27]: Total Sessions
+              - paragraph [ref=e28]: "0"
+            - img [ref=e30]
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - paragraph [ref=e36]: Completed
+              - paragraph [ref=e37]: "0"
+            - img [ref=e39]
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: Avg Score
+              - paragraph [ref=e46]: —
+            - img [ref=e48]
+          - generic [ref=e52]:
+            - generic [ref=e53]:
+              - paragraph [ref=e54]: Best Score
+              - paragraph [ref=e55]: —
+            - img [ref=e57]
+        - generic [ref=e60]:
+          - heading "Recent sessions" [level=2] [ref=e61]
+          - generic [ref=e62]:
+            - img [ref=e63]
+            - paragraph [ref=e66]: No interviews yet
+            - paragraph [ref=e67]: Start your first session to see it here.
+            - link "Start first interview" [ref=e68] [cursor=pointer]:
+              - /url: /interviews/new
+              - img [ref=e69]
+              - text: Start first interview
+  - button "Open Next.js Dev Tools" [ref=e75] [cursor=pointer]:
+    - img [ref=e76]
+  - alert [ref=e79]

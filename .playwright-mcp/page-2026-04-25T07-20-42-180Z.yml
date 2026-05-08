@@ -1,0 +1,93 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: ◆
+        - generic [ref=e7]: InterviewAI
+      - generic [ref=e8]:
+        - link "Sign in" [ref=e9] [cursor=pointer]:
+          - /url: /login
+        - link "Get started" [ref=e10] [cursor=pointer]:
+          - /url: /register
+  - generic [ref=e12]:
+    - generic [ref=e13]: Powered by Google Gemini Realtime
+    - heading "Practice interviews. Land the job." [level=1] [ref=e15]:
+      - text: Practice interviews.
+      - text: Land the job.
+    - paragraph [ref=e16]: AI-powered voice interviews tailored to any job description. Real-time conversation, instant analysis, detailed feedback.
+    - generic [ref=e17]:
+      - link "Get started free" [ref=e18] [cursor=pointer]:
+        - /url: /register
+        - text: Get started free
+        - img [ref=e19]
+      - link "Sign in to dashboard" [ref=e21] [cursor=pointer]:
+        - /url: /login
+  - generic [ref=e23]:
+    - paragraph [ref=e24]: Everything you need to prep
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - img [ref=e28]
+        - heading "AI Voice Interviewer" [level=3] [ref=e31]
+        - paragraph [ref=e32]: Google Gemini conducts real interviews with follow-up questions, structured phases, and natural conversation.
+      - generic [ref=e33]:
+        - img [ref=e35]
+        - heading "Any Role, Any Language" [level=3] [ref=e38]
+        - paragraph [ref=e39]: Paste any job description. Interview in English, Hindi, or Marathi. Tailored questions every time.
+      - generic [ref=e40]:
+        - img [ref=e42]
+        - heading "Instant Deep Feedback" [level=3] [ref=e44]
+        - paragraph [ref=e45]: Communication, technical, and confidence scores. Per-question review with ideal answers.
+  - generic [ref=e47]:
+    - paragraph [ref=e48]: How it works
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]: "01"
+        - generic [ref=e52]:
+          - heading "Upload a job description" [level=3] [ref=e53]
+          - paragraph [ref=e54]: Paste or upload any JD. The AI reads every requirement.
+      - generic [ref=e55]:
+        - generic [ref=e56]: "02"
+        - generic [ref=e57]:
+          - heading "Speak naturally" [level=3] [ref=e58]
+          - paragraph [ref=e59]: The AI interviewer asks structured questions — you answer out loud.
+      - generic [ref=e60]:
+        - generic [ref=e61]: "03"
+        - generic [ref=e62]:
+          - heading "Review your results" [level=3] [ref=e63]
+          - paragraph [ref=e64]: Get scores, Q&A breakdowns, strengths, and improvement tips instantly.
+  - generic [ref=e67]:
+    - generic [ref=e68]:
+      - paragraph [ref=e69]: After every session
+      - heading "Detailed feedback, not just a score." [level=2] [ref=e70]:
+        - text: Detailed feedback,
+        - text: not just a score.
+      - paragraph [ref=e71]: Every interview ends with a full breakdown — per-question analysis with ideal answers, communication and technical scores, specific strengths and improvement areas.
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - img [ref=e74]
+        - text: Overall score out of 100
+      - generic [ref=e77]:
+        - img [ref=e78]
+        - text: Communication, technical & confidence ratings
+      - generic [ref=e81]:
+        - img [ref=e82]
+        - text: Per-question breakdown with ideal answers
+      - generic [ref=e85]:
+        - img [ref=e86]
+        - text: Strengths & areas for improvement
+      - generic [ref=e89]:
+        - img [ref=e90]
+        - text: Full conversation transcript
+  - generic [ref=e94]:
+    - heading "Ready to practice?" [level=2] [ref=e95]
+    - paragraph [ref=e96]: Create a free account and start your first AI interview in under 2 minutes.
+    - link "Start your first interview" [ref=e97] [cursor=pointer]:
+      - /url: /register
+      - text: Start your first interview
+      - img [ref=e98]
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e103]: ◆
+        - generic [ref=e104]: InterviewAI
+      - paragraph [ref=e105]: © 2026 InterviewAI. All rights reserved.

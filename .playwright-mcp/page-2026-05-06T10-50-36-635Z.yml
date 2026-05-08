@@ -1,0 +1,141 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "◆ ProMock" [ref=e5] [cursor=pointer]:
+        - /url: /dashboard
+        - generic [ref=e6]: ◆
+        - generic [ref=e7]: ProMock
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /dashboard
+        - link "New Interview" [ref=e10] [cursor=pointer]:
+          - /url: /interviews/new
+        - link "Jobs" [ref=e11] [cursor=pointer]:
+          - /url: /jobs
+        - link "Resume" [ref=e12] [cursor=pointer]:
+          - /url: /resume
+        - link "Settings" [ref=e13] [cursor=pointer]:
+          - /url: /settings
+      - generic [ref=e14]:
+        - generic "Test User" [ref=e15]: T
+        - button "Sign out" [ref=e16]
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - img [ref=e23]
+            - generic [ref=e26]: Ready to practice
+          - heading "Welcome back, Test" [level=1] [ref=e27]
+          - paragraph [ref=e28]: Track your progress, review past sessions, or jump into a new mock interview.
+        - generic [ref=e29]:
+          - link "Browse Jobs" [ref=e30] [cursor=pointer]:
+            - /url: /jobs
+            - img [ref=e31]
+            - text: Browse Jobs
+          - link "New Interview" [ref=e34] [cursor=pointer]:
+            - /url: /interviews/new
+            - img [ref=e35]
+            - text: New Interview
+            - img [ref=e36]
+      - generic [ref=e38]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - paragraph [ref=e42]: Total Sessions
+            - paragraph [ref=e43]: "2"
+          - img [ref=e45]
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - paragraph [ref=e51]: Completed
+            - paragraph [ref=e52]: "1"
+          - img [ref=e54]
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - paragraph [ref=e60]: Avg Score
+            - paragraph [ref=e61]: "0"
+          - img [ref=e63]
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - paragraph [ref=e69]: Best Score
+            - paragraph [ref=e70]: "0"
+          - img [ref=e72]
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - heading "Quick start" [level=2] [ref=e77]
+          - link "Custom role →" [ref=e78] [cursor=pointer]:
+            - /url: /interviews/new
+        - generic [ref=e79]:
+          - link "Python Developer Backend fundamentals, async, profiling" [ref=e80] [cursor=pointer]:
+            - /url: /interviews/new?role=Python%20Developer
+            - generic [ref=e81]:
+              - img [ref=e83]
+              - generic [ref=e87]:
+                - heading "Python Developer" [level=3] [ref=e88]
+                - paragraph [ref=e89]: Backend fundamentals, async, profiling
+              - img [ref=e90]
+          - link "Frontend Developer React, accessibility, performance" [ref=e92] [cursor=pointer]:
+            - /url: /interviews/new?role=Frontend%20Developer
+            - generic [ref=e93]:
+              - img [ref=e95]
+              - generic [ref=e99]:
+                - heading "Frontend Developer" [level=3] [ref=e100]
+                - paragraph [ref=e101]: React, accessibility, performance
+              - img [ref=e102]
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - img [ref=e108]
+          - generic [ref=e113]:
+            - generic [ref=e114]:
+              - img [ref=e115]
+              - generic [ref=e118]: NEW · AI-Powered
+            - heading "Resume Analyser" [level=3] [ref=e119]
+            - paragraph [ref=e120]: Get your overall score, ATS rating, skill gaps, and line-by-line improvements with GLM-4.7 AI.
+        - link "Analyse Resume" [ref=e121] [cursor=pointer]:
+          - /url: /resume
+          - text: Analyse Resume
+          - img [ref=e122]
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - heading "Recent sessions" [level=2] [ref=e126]
+          - generic [ref=e127]: 2 total
+        - table [ref=e129]:
+          - rowgroup [ref=e130]:
+            - row "When Role Language Status Score" [ref=e131]:
+              - columnheader "When" [ref=e132]
+              - columnheader "Role" [ref=e133]
+              - columnheader "Language" [ref=e134]
+              - columnheader "Status" [ref=e135]
+              - columnheader "Score" [ref=e136]
+              - columnheader [ref=e137]
+          - rowgroup [ref=e138]:
+            - row "2026-04-25 Frontend Engineer English In progress — View" [ref=e139]:
+              - cell "2026-04-25" [ref=e140]
+              - cell "Frontend Engineer" [ref=e141]
+              - cell "English" [ref=e142]:
+                - generic [ref=e143]:
+                  - img [ref=e144]
+                  - text: English
+              - cell "In progress" [ref=e148]:
+                - generic [ref=e149]: In progress
+              - cell "—" [ref=e151]
+              - cell "View" [ref=e152]:
+                - link "View" [ref=e153] [cursor=pointer]:
+                  - /url: /interviews/cmoe0ne9u0004u70c8kys7lnd
+                  - text: View
+                  - img [ref=e154]
+            - row "2026-04-25 Frontend Engineer English Completed 0 View" [ref=e156]:
+              - cell "2026-04-25" [ref=e157]
+              - cell "Frontend Engineer" [ref=e158]
+              - cell "English" [ref=e159]:
+                - generic [ref=e160]:
+                  - img [ref=e161]
+                  - text: English
+              - cell "Completed" [ref=e165]:
+                - generic [ref=e166]: Completed
+              - cell "0" [ref=e168]:
+                - generic [ref=e169]: "0"
+              - cell "View" [ref=e170]:
+                - link "View" [ref=e171] [cursor=pointer]:
+                  - /url: /interviews/cmoe0hzoo0002u70cfdlsrfg6
+                  - text: View
+                  - img [ref=e172]

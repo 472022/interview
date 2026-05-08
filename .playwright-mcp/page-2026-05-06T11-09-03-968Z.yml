@@ -1,0 +1,56 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ ProMock" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: ProMock
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Jobs" [ref=e11] [cursor=pointer]:
+            - /url: /jobs
+          - link "Resume" [ref=e12] [cursor=pointer]:
+            - /url: /resume
+          - link "Settings" [ref=e13] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e14]:
+          - generic "QA Tester" [ref=e15]: Q
+          - button "Sign out" [ref=e16]
+    - main [ref=e17]:
+      - generic:
+        - generic [ref=e133]:
+          - paragraph: Agent is listening, ask it a question
+          - generic "Voice assistant controls" [ref=e135]:
+            - generic [ref=e137]:
+              - textbox "Type something..." [ref=e138]
+              - button "Send" [disabled]:
+                - img
+            - generic [ref=e139]:
+              - generic [ref=e140]:
+                - generic [ref=e141]:
+                  - button "Toggle microphone" [pressed] [ref=e142]:
+                    - img
+                  - combobox [ref=e143]:
+                    - img
+                - generic [ref=e144]:
+                  - button "Toggle camera" [ref=e145]:
+                    - img
+                  - combobox [ref=e146]:
+                    - img
+                - button "Toggle screen share" [ref=e147]:
+                  - img
+                - button "Toggle transcript" [active] [pressed] [ref=e148]:
+                  - img
+              - button "END CALL" [ref=e153]:
+                - img
+                - generic [ref=e154]: END CALL
+        - generic:
+          - generic: REC
+        - button "Record screen" [ref=e156]: Record screen
+  - button "Open Next.js Dev Tools" [ref=e111] [cursor=pointer]:
+    - img [ref=e112]
+  - alert [ref=e115]

@@ -1,0 +1,60 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ InterviewAI" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: InterviewAI
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Settings" [ref=e11] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e12]:
+          - generic "Test User" [ref=e13]: T
+          - button "Sign out" [ref=e14]
+    - main [ref=e15]:
+      - generic:
+        - generic [ref=e40]:
+          - log [ref=e43]
+          - generic [ref=e57]:
+            - paragraph: Agent is listening, ask it a question
+            - generic "Voice assistant controls" [ref=e59]:
+              - generic [ref=e61]:
+                - textbox "Type something..." [active] [ref=e62]
+                - button "Send" [disabled]:
+                  - img
+              - generic [ref=e63]:
+                - generic [ref=e64]:
+                  - generic [ref=e65]:
+                    - button "Toggle microphone" [pressed] [ref=e66]:
+                      - img
+                    - combobox [ref=e71]:
+                      - img
+                  - generic [ref=e72]:
+                    - button "Toggle camera" [ref=e73]:
+                      - img
+                    - combobox [ref=e74]:
+                      - img
+                  - button "Toggle screen share" [ref=e75]:
+                    - img
+                  - button "Toggle transcript" [pressed] [ref=e76]:
+                    - img
+                - button "END CALL" [ref=e77]:
+                  - img
+                  - generic [ref=e78]: END CALL
+        - paragraph [ref=e81]: Connecting to AI interviewer…
+        - generic:
+          - generic: REC
+        - generic [ref=e82]:
+          - img [ref=e83]
+          - generic [ref=e86]:
+            - paragraph [ref=e87]: Camera Required
+            - paragraph [ref=e88]: Please enable your camera to continue the interview.
+          - button "Enable Camera" [ref=e89]
+  - button "Open Next.js Dev Tools" [ref=e35] [cursor=pointer]:
+    - img [ref=e36]
+  - alert [ref=e39]

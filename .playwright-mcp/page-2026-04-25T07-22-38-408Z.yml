@@ -1,0 +1,43 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ InterviewAI" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: InterviewAI
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Settings" [ref=e11] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e12]:
+          - generic "Test User" [ref=e13]: T
+          - button "Sign out" [ref=e14]
+    - main [ref=e15]:
+      - generic [ref=e80]:
+        - heading "Start a new interview" [level=1] [ref=e81]
+        - paragraph [ref=e82]: Choose a language and provide the job description. The AI will tailor the interview to it.
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - text: Interview language
+            - combobox "Interview language" [ref=e85]:
+              - option "English" [selected]
+              - option "Hindi"
+              - option "Marathi"
+          - generic [ref=e86]:
+            - text: Target role (optional)
+            - textbox "Target role (optional)" [ref=e87]:
+              - /placeholder: e.g. Frontend Engineer
+              - text: Frontend Engineer
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: Job description
+              - button "Upload .txt / .md file" [ref=e91]
+            - textbox "Paste the job description here, or upload a .txt file above…" [ref=e92]: We are looking for a Frontend Engineer with 2+ years of experience in React, TypeScript, and modern CSS. You will build responsive UIs, collaborate with design, and write clean maintainable code. Strong knowledge of hooks, state management, and performance optimization required.
+          - button "Start interview" [ref=e93]
+  - button "Open Next.js Dev Tools" [ref=e75] [cursor=pointer]:
+    - img [ref=e76]
+  - alert [ref=e79]: Start a new interview

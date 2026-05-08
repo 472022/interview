@@ -1,0 +1,48 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "◆ InterviewAI" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: ◆
+          - generic [ref=e7]: InterviewAI
+        - navigation [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard
+          - link "New Interview" [ref=e10] [cursor=pointer]:
+            - /url: /interviews/new
+          - link "Settings" [ref=e11] [cursor=pointer]:
+            - /url: /settings
+        - generic [ref=e12]:
+          - generic "Test User" [ref=e13]: T
+          - button "Sign out" [ref=e14]
+    - main [ref=e15]:
+      - generic:
+        - generic [ref=e94]:
+          - log [ref=e97]:
+            - generic "12:53:24 India Standard Time" [ref=e137]:
+              - paragraph [ref=e140]: Hi, I'm Alex, an AI interviewer for this general position. This interview will take approximately 30 minutes, and we'll cover your background, technical skills, and behavioral competencies. To start, could you please introduce yourself?
+          - generic "Voice assistant controls" [ref=e113]:
+            - generic [ref=e115]:
+              - textbox "Type something..." [ref=e116]
+              - button "Send" [disabled]:
+                - img
+            - generic [ref=e117]:
+              - generic [ref=e118]:
+                - button "Toggle microphone" [pressed] [ref=e120]:
+                  - img
+                - button "Toggle camera" [pressed] [ref=e122]:
+                  - img
+                - button "Toggle screen share" [ref=e123]:
+                  - img
+                - button "Toggle transcript" [pressed] [ref=e124]:
+                  - img
+              - button "END CALL" [ref=e132]:
+                - img
+                - generic [ref=e133]: END CALL
+        - paragraph [ref=e136]: Connecting to AI interviewer…
+        - generic:
+          - generic: REC
+  - button "Open Next.js Dev Tools" [ref=e75] [cursor=pointer]:
+    - img [ref=e76]
+  - alert [ref=e79]: InterviewAI — Practice interviews, land the job

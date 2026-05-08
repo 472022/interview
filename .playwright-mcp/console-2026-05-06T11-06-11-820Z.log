@@ -1,0 +1,216 @@
+[      46ms] [INFO] Page leave detected, disconnecting {room: interview_rTiJtdSPJi, roomID: RM_bAAUzXPox4Kj, participant: cmotxwtdy0000u7904cu0momb:cmoty18og0002u790tt714hfk, pID: PA_EorBw72LsKvz} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27732
+[      57ms] [INFO] disconnect from room {room: interview_rTiJtdSPJi, roomID: RM_bAAUzXPox4Kj, participant: cmotxwtdy0000u7904cu0momb:cmoty18og0002u790tt714hfk, pID: PA_EorBw72LsKvz} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27705
+[     561ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     564ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     565ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     565ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     565ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     565ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     565ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[     843ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[     948ms] [INFO] publishing track {room: interview_rTiJtdSPJi, roomID: RM_bAAUzXPox4Kj, participant: cmotxwtdy0000u7904cu0momb:cmoty18og0002u790tt714hfk, pID: PA_EorBw72LsKvz, trackID: undefined} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:24273
+[    2233ms] [ERROR] Finalization error: TypeError: Failed to fetch
+    at InterviewSessionInner.useEffect.finalize (http://localhost:3000/_next/static/chunks/_54de6034._.js:6282:47) @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:2359
+[    3033ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[   48432ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   48614ms] [LOG] [Fast Refresh] done in 289ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[   48821ms] [WARNING] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:968
+[   49508ms] [INFO] publishing track {room: undefined, roomID: undefined, participant: undefined, pID: undefined, trackID: undefined} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:24273
+[   50314ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[   50316ms] [LOG] [Fast Refresh] done in 106ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  416732ms] [INFO] Page leave detected, disconnecting {room: interview_DJA1H2HS7V, roomID: RM_2RAipZguEkWU, participant: cmotxwtdy0000u7904cu0momb:cmotyd0h40004u790mtg9g22b, pID: PA_fTBJRnYLfpGR} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27732
+[  416737ms] [INFO] disconnect from room {room: interview_DJA1H2HS7V, roomID: RM_2RAipZguEkWU, participant: cmotxwtdy0000u7904cu0momb:cmotyd0h40004u790mtg9g22b, pID: PA_fTBJRnYLfpGR} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27705
+[  417199ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[  417200ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[  417203ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[  417204ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[  417205ms] Error: Interview session has ended — not reconnecting.
+    at InterviewSession.useMemo[tokenSource] [as customFn] (http://localhost:3000/_next/static/chunks/_54de6034._.js:6682:31)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30042:45)
+    at Generator.next (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8911:71
+    at new Promise (<anonymous>)
+    at __awaiter (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8893:12)
+    at TokenSourceCustom.update (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30041:16)
+    at TokenSourceCustom.<anonymous> (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:30009:50)
+    at Generator.next (<anonymous>)
+    at fulfilled (http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:8896:32)
+[  417295ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  417341ms] [INFO] publishing track {room: interview_DJA1H2HS7V, roomID: RM_2RAipZguEkWU, participant: cmotxwtdy0000u7904cu0momb:cmotyd0h40004u790mtg9g22b, pID: PA_fTBJRnYLfpGR, trackID: undefined} @ http://localhost:3000/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:24273
+[  417351ms] [ERROR] Finalization error: TypeError: Failed to fetch
+    at InterviewSessionInner.useEffect.finalize (http://localhost:3000/_next/static/chunks/_54de6034._.js:6271:31) @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:2359
+[  417682ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[  430212ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  430220ms] [LOG] [Fast Refresh] done in 108ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  430848ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:3000/api/auth/callback/credentials:0
+[  482147ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  482148ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  492058ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  492128ms] [LOG] [Fast Refresh] done in 181ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  492539ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  492661ms] [LOG] [Fast Refresh] done in 223ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  493862ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  493914ms] [LOG] [Fast Refresh] done in 166ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  506471ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  506544ms] [LOG] [Fast Refresh] done in 175ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  506887ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  507857ms] [LOG] [Fast Refresh] done in 1080ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  510350ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  511497ms] [LOG] [Fast Refresh] done in 1247ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  511708ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  511745ms] [LOG] [Fast Refresh] done in 144ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  511858ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  511862ms] [LOG] [Fast Refresh] done in 115ms @ http://localhost:3000/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  674992ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[  678146ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  678889ms] [LOG] [Fast Refresh] done in 848ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  678996ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  679122ms] [LOG] [Fast Refresh] done in 231ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  679275ms] [WARNING] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:968
+[  679288ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  679297ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  692078ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  692749ms] [LOG] [Fast Refresh] done in 775ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  694938ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  694956ms] [LOG] [Fast Refresh] done in 120ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  696644ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  697424ms] [LOG] [Fast Refresh] done in 886ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  697527ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  697751ms] [LOG] [Fast Refresh] done in 325ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  698769ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_compiled_react-dom_694f253a._.js:14537
+[  699311ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  699314ms] [LOG] [Fast Refresh] done in 114ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  700594ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  701634ms] [LOG] [Fast Refresh] done in 1150ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  701743ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  701967ms] [LOG] [Fast Refresh] done in 331ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  702069ms] [WARNING] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_9324ade1._.js:968
+[  702104ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  702148ms] [LOG] [Fast Refresh] done in 148ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  720693ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  720999ms] [LOG] [Fast Refresh] done in 406ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  721476ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  738727ms] [LOG] [Fast Refresh] done in 17361ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  738843ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  739175ms] [LOG] [Fast Refresh] done in 448ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  741238ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  741310ms] [WARNING] Item with key lk-user-choices does not exist in local storage. @ http://localhost:3001/_next/static/chunks/cec52_%40livekit_components-react_dist_faabbc3b._.js:3930
+[  741313ms] [WARNING] Item with key lk-user-choices does not exist in local storage. @ http://localhost:3001/_next/static/chunks/cec52_%40livekit_components-react_dist_faabbc3b._.js:3930
+[  743088ms] [LOG] [Fast Refresh] done in 2084ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  743209ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5949
+[  743247ms] [LOG] [Fast Refresh] done in 145ms @ http://localhost:3001/_next/static/chunks/eb2f1_next_dist_client_24d4103d._.js:5809
+[  744398ms] [INFO] publishing track {room: undefined, roomID: undefined, participant: undefined, pID: undefined, trackID: undefined} @ http://localhost:3001/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:24273
+[  991808ms] [INFO] Page leave detected, disconnecting {room: interview_Okkhm2TwhJ, roomID: RM_6at3pZhggwuD, participant: cmody92s00000u73sal2nzvgo:cmotyrgcb0001u71od53t1ars, pID: PA_8XH2tmcZDWeE} @ http://localhost:3001/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27732
+[  991829ms] [INFO] disconnect from room {room: interview_Okkhm2TwhJ, roomID: RM_6at3pZhggwuD, participant: cmody92s00000u73sal2nzvgo:cmotyrgcb0001u71od53t1ars, pID: PA_8XH2tmcZDWeE} @ http://localhost:3001/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27705
+[  991875ms] [WARNING] detected connection state mismatch {room: interview_Okkhm2TwhJ, roomID: RM_6at3pZhggwuD, participant: cmody92s00000u73sal2nzvgo:cmotyrgcb0001u71od53t1ars, pID: PA_8XH2tmcZDWeE, numFailures: 1} @ http://localhost:3001/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27226
+[  991882ms] [INFO] Page leave detected, disconnecting {room: interview_Okkhm2TwhJ, roomID: RM_6at3pZhggwuD, participant: cmody92s00000u73sal2nzvgo:cmotyrgcb0001u71od53t1ars, pID: PA_8XH2tmcZDWeE} @ http://localhost:3001/_next/static/chunks/1caa0_livekit-client_dist_livekit-client_esm_mjs_9fcc770b._.js:27732

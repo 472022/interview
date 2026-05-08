@@ -1,0 +1,57 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - link "◆ ProMock" [ref=e4] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e5]: ◆
+      - generic [ref=e6]: ProMock
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - heading "Create account" [level=1] [ref=e9]
+        - paragraph [ref=e10]: Free forever. No credit card required.
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - img [ref=e13]
+          - text: Unlimited mock interviews
+        - listitem [ref=e15]:
+          - img [ref=e16]
+          - text: AI-graded feedback in seconds
+        - listitem [ref=e18]:
+          - img [ref=e19]
+          - text: Re-watch every session
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - text: Name
+          - generic [ref=e23]:
+            - img
+            - textbox "Name" [ref=e24]:
+              - /placeholder: Jane Smith
+        - generic [ref=e25]:
+          - text: Email
+          - generic [ref=e26]:
+            - img
+            - textbox "Email" [ref=e27]:
+              - /placeholder: you@example.com
+        - generic [ref=e28]:
+          - text: Password
+          - generic [ref=e29]:
+            - img
+            - textbox "Password" [ref=e30]:
+              - /placeholder: At least 8 characters
+            - button "Show password" [ref=e31]:
+              - img [ref=e32]
+        - button "Create account" [ref=e35]:
+          - text: Create account
+          - img [ref=e36]
+        - paragraph [ref=e38]:
+          - text: By creating an account, you agree to our
+          - link "Terms" [ref=e39] [cursor=pointer]:
+            - /url: "#"
+          - text: "&"
+          - link "Privacy Policy" [ref=e40] [cursor=pointer]:
+            - /url: "#"
+          - text: .
+      - generic [ref=e45]: or
+      - paragraph [ref=e46]:
+        - text: Already have an account?
+        - link "Sign in →" [ref=e47] [cursor=pointer]:
+          - /url: /login
